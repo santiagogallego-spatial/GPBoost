@@ -1,0 +1,11 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+cat <<EOF > .gitignore
+.pixi/
+__pycache__/
+*.pyc
+outputs/
+.DS_Store
+EOF
