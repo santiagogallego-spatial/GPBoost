@@ -6,6 +6,6 @@ cat <<EOF > .gitignore
 .pixi/
 __pycache__/
 *.pyc
-outputs/
+models/
 .DS_Store
 EOF
